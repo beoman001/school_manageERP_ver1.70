@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Admin Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <style>
+        body.dark h1,
+        body.dark h2,
+        body.dark h3 {
+            color: #ffffff; /* Turns text white in dark mode */
+        }
+        body.dark {
+            color: #ffffff; /* Ensures normal text is also white in dark mode */
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>🏫 School ERP</h2>
+    <a href="/admin">Dashboard</a>
+    <a href="/add-student">Add Student</a>
+    <a href="/manage-students">Manage Students</a>
+    <a href="/add-teacher">Add Teacher</a>
+    <a href="/manage-teachers">Manage Teachers</a>
+    <a href="/add-parent">Add Parent</a>
+    <a href="/manage-parents">Manage Parents</a>
+    <a href="/fee-management">Fee Management</a>
+    <a href="/exam-management">Exam Management</a>
+    <a href="/timetable-management">Timetable</a>
+    <a href="/bus-fee-management">Bus Fee Management</a>
+    <a href="/">Logout</a>
+</div>
+
+<div class="content">
+
+    <div class="notice">
+        Welcome To School ERP System
+    </div>
+
+    <button onclick="darkMode()">
+        Dark Mode
+    </button>
+
+    <br><br>
+
+    <h1>Admin Dashboard</h1>
+
+    <div class="card">
+        <h2>Students : {{ student_count }}</h2>
+    </div>
+
+    <div class="card">
+        <h2>Teachers : {{ teacher_count }}</h2>
+    </div>
+
+    <div class="card">
+        <h2>Parents : {{ parent_count }}</h2>
+    </div>
+
+</div>
+
+<script>
+    function darkMode() {
+        document.body.classList.toggle("dark");
+    }
+</script>
+
+</body>
+</html>

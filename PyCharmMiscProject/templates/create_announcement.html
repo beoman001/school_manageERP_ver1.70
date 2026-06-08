@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Create Announcement</title>
+    <link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<h1>Create Announcement</h1>
+
+<form action="/save-announcement"
+method="POST">
+
+<input
+type="text"
+name="title"
+placeholder="Title">
+
+<br><br>
+
+<textarea
+name="message"
+placeholder="Announcement Message">
+</textarea>
+
+<br><br>
+
+<input
+type="text"
+name="sender"
+placeholder="Sender">
+
+<br><br>
+
+<button type="submit">
+
+Publish
+
+</button>
+
+</form>
+
+</body>
+</html>

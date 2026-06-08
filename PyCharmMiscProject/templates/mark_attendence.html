@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance</title>
+</head>
+
+<body>
+
+<h1>Mark Attendance</h1>
+
+<form action="/save-attendance"
+method="POST">
+
+<label>Roll No</label>
+
+<input type="text"
+name="roll_no">
+
+<br><br>
+
+<label>Student Name</label>
+
+<input type="text"
+name="student_name">
+
+<br><br>
+
+<label>Date</label>
+
+<input type="date"
+name="date">
+
+<br><br>
+
+<label>Status</label>
+
+<select name="status">
+
+<option>
+Present
+</option>
+
+<option>
+Absent
+</option>
+
+</select>
+
+<br><br>
+
+<button type="submit">
+
+Save Attendance
+
+</button>
+
+</form>
+
+</body>
+
+</html>

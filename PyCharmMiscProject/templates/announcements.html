@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Announcements</title>
+</head>
+
+<body>
+
+<h1>School Announcements</h1>
+
+{% for a in announcements %}
+
+<div border="1">
+
+<h2>{{ a.title }}</h2>
+
+<p>{{ a.message }}</p>
+
+<p>
+<b>From:</b>
+{{ a.sender }}
+</p>
+
+<hr>
+
+</div>
+
+{% endfor %}
+
+</body>
+</html>

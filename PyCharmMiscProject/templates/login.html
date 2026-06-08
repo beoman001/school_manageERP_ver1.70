@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>School ERP Login</title>
+
+<style>
+
+body{
+
+margin:0;
+padding:0;
+
+background:#0f172a;
+
+font-family:Arial,sans-serif;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+height:100vh;
+
+}
+
+.login-box{
+
+background:#1e293b;
+
+padding:30px;
+
+border-radius:20px;
+
+width:400px;
+
+text-align:center;
+
+box-shadow:0 0 20px rgba(0,0,0,0.4);
+
+animation:fadeIn 1s;
+
+}
+
+h1{
+
+color:white;
+
+margin-bottom:10px;
+
+}
+
+p{
+
+color:#cbd5e1;
+
+}
+
+input,
+select{
+
+width:90%;
+
+padding:12px;
+
+margin-top:10px;
+
+border:none;
+
+border-radius:10px;
+
+outline:none;
+
+}
+
+button{
+
+width:95%;
+
+padding:12px;
+
+margin-top:15px;
+
+border:none;
+
+border-radius:10px;
+
+background:#2563eb;
+
+color:white;
+
+font-size:16px;
+
+cursor:pointer;
+
+transition:0.3s;
+
+}
+
+button:hover{
+
+transform:translateY(-3px);
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h1>🏫 School ERP</h1>
+
+<p>School Management System</p>
+
+<form action="/login" method="POST">
+
+<select name="role">
+
+<option>Admin</option>
+
+<option>Principal</option>
+
+<option>Teacher</option>
+
+<option>Student</option>
+
+<option>Parent</option>
+
+</select>
+
+<br>
+
+<input
+type="text"
+name="username"
+placeholder="Username">
+
+<br>
+
+<input
+type="password"
+name="password"
+placeholder="Password">
+
+<br>
+
+<button type="submit">
+
+Login
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+<title>My Marks</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<h1>Exam Results</h1>
+
+<table border="1">
+
+<tr>
+
+<th>Subject</th>
+<th>Exam</th>
+<th>Marks</th>
+
+</tr>
+
+{% for mark in marks %}
+
+<tr>
+
+<td>{{ mark.subject }}</td>
+
+<td>{{ mark.exam_name }}</td>
+
+<td>{{ mark.marks }}</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+</body>
+
+</html>

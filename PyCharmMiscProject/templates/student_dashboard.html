@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Dashboard</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<h2>🏫 School ERP</h2>
+
+<a href="/student">Dashboard</a>
+<a href="/view-attendance">Attendance</a>
+<a href="/view-marks">Marks</a>
+<a href="/announcements">Announcements</a>
+<a href="/request-tc">Request TC</a>
+<a href="/request-migration">Migration</a>
+<a href="/">Logout</a>
+
+</div>
+
+<div class="content">
+
+<div class="notice">
+🎓 Welcome Student
+</div>
+
+<h1>Student Dashboard</h1>
+
+<div class="card">
+<h2>📈 Attendance Report</h2>
+</div>
+
+<div class="card">
+<h2>🏆 Exam Results</h2>
+</div>
+
+<div class="card">
+<h2>📢 School Announcements</h2>
+</div>
+
+</div>
+
+</body>
+
+</html>
